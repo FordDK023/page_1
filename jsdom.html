@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale">
+    <title>JavaScriptDOM</title>
+    
+</head>
+<body>
+    
+    <div>
+        <input type="checkbox" name="interest" value="หนังสือ">หนังสือ
+        <input type="checkbox" name="interest" value="เกม">เกม
+        <input type="checkbox" name="interest" value="กีฬา">กีฬา
+    </div>
+
+    <script>
+        console.log('Hello');
+        //let fnDOM=document.getElementById("firstname");
+        //console.log(fnDOM.value);
+        //console.log(document.querySelector('#firstname').value);
+
+        //const inputs=document.querySelectorALL('input[name=\"interest\]');
+        
+        let inputs=document.querySelectorAll('input[name=\"interest\]');
+
+        for(let i=0; i < inputs.lenght; i++){
+            console.log(inputs[i].value);
+        }
+        console.log(inputs[0].value);
+    </script>
+</body>
+</html>
